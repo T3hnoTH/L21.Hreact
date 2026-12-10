@@ -1,0 +1,55 @@
+.section {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.heading {
+  margin: 0 0 18px;
+  font-size: 22px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.author {
+  font-weight: 700;
+}
+
+.stars {
+  color: #d97706;
+  font-size: 14px;
+}
+
+.comment {
+  margin: 0;
+}
+
+.date {
+  margin-top: auto;
+  color: var(--muted);
+  font-size: 13px;
+}

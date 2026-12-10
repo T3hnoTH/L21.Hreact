@@ -1,0 +1,152 @@
+.summary {
+  position: sticky;
+  top: 80px;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.heading {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.promoForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.promoInput {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.promoInput:focus {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.promoBtn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.promoBtn:hover {
+  background: var(--accent-hover);
+}
+
+.promoError {
+  margin: 0 0 10px;
+  color: var(--danger);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.promoApplied {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background: #ecfdf5;
+  color: var(--success);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.promoRemove {
+  border: none;
+  background: transparent;
+  color: var(--success);
+  font-weight: 700;
+  padding: 0 4px;
+}
+
+.deliveryHint {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.list {
+  margin: 0 0 16px;
+}
+
+.list div {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.list dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.discountRow {
+  color: var(--success);
+}
+
+.freeText {
+  color: var(--success);
+}
+
+.total {
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 18px;
+}
+
+.total dd {
+  font-weight: 800;
+}
+
+/* Головна кнопка — посилання на оформлення */
+.checkout {
+  display: block;
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.checkout:hover {
+  background: var(--accent-hover);
+}
+
+.clear {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.clear:hover {
+  border-color: var(--danger);
+  color: var(--danger);
+}
